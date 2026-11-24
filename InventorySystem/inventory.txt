@@ -1,0 +1,8 @@
+HP Laptop,5500.0,8
+Dell Laptop,6200.0,5
+Wireless Mouse,120.0,30
+USB Keyboard,180.0,20
+24-inch Monitor,1450.0,10
+USB Flash Drive 64GB,95.0,40
+Laptop Charger,250.0,15
+HDMI Cable,80.0,25

@@ -1,0 +1,314 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f4f6fb;
+  color: #202938;
+}
+
+.app-background {
+  min-height: 100vh;
+  background: #f4f6fb;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  background: #172338;
+  color: white;
+  min-height: 100vh;
+  position: relative;
+}
+
+.sidebar h3 {
+  font-size: 23px;
+  letter-spacing: -1px;
+}
+
+.sidebar-label {
+  color: #8793a8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-top: 35px;
+  margin-bottom: 15px;
+}
+
+.sidebar-link {
+  display: block;
+  color: #b8c3d4;
+  text-decoration: none;
+  padding: 13px 14px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+  background: #293d5b;
+  color: white;
+}
+
+.sidebar-footer {
+  position: absolute;
+  bottom: 25px;
+  left: 24px;
+  color: #c2ccda;
+  font-size: 13px;
+}
+
+.sidebar-footer small {
+  color: #8793a8;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+  min-height: 100vh;
+}
+
+.main-content h2 {
+  color: #172338;
+  letter-spacing: -1px;
+}
+
+/* STATISTICS CARDS */
+
+.stat-card {
+  background: white;
+  padding: 23px;
+  border-radius: 13px;
+  border: 1px solid #e9edf4;
+  height: 100%;
+  box-shadow: 0 3px 12px rgba(20, 35, 60, 0.03);
+}
+
+.stat-card p {
+  color: #758197;
+  font-size: 13px;
+  margin-top: 18px;
+  margin-bottom: 7px;
+}
+
+.stat-card h3 {
+  font-weight: 800;
+  font-size: 27px;
+  color: #172338;
+  margin-bottom: 5px;
+}
+
+.stat-card small {
+  color: #929bad;
+  font-size: 11px;
+}
+
+.stat-card .stock-value {
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+
+.stat-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  font-size: 20px;
+}
+
+.stat-icon.blue {
+  background: #e8f0ff;
+  color: #3975e8;
+}
+
+.stat-icon.green {
+  background: #e5f8ef;
+  color: #1baf70;
+}
+
+.stat-icon.purple {
+  background: #f0eaff;
+  color: #8758d6;
+}
+
+.stat-icon.orange {
+  background: #fff0df;
+  color: #e99535;
+}
+
+/* CONTENT CARDS */
+
+.content-card {
+  background: white;
+  padding: 27px;
+  border-radius: 13px;
+  border: 1px solid #e9edf4;
+  box-shadow: 0 3px 12px rgba(20, 35, 60, 0.03);
+}
+
+.card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.content-card h4 {
+  color: #172338;
+  font-size: 18px;
+}
+
+/* FORM */
+
+.form-label {
+  font-weight: 600;
+  font-size: 13px;
+  color: #44516a;
+}
+
+.form-control {
+  padding: 11px 13px;
+  border-color: #dfe5ee;
+  font-size: 13px;
+}
+
+.form-control:focus {
+  border-color: #5888e8;
+  box-shadow: 0 0 0 3px rgba(65, 117, 218, 0.1);
+}
+
+/* BUTTONS */
+
+.btn {
+  border-radius: 7px;
+  font-size: 13px;
+  padding: 10px 15px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #356fe0;
+  border-color: #356fe0;
+}
+
+.btn-primary:hover {
+  background: #285dc3;
+  border-color: #285dc3;
+}
+
+/* SEARCH */
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #dfe5ee;
+  border-radius: 8px;
+  padding: 9px 12px;
+  min-width: 230px;
+  color: #8290a5;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 12px;
+  color: #202938;
+}
+
+.search-box input::placeholder {
+  color: #9ba6b7;
+}
+
+/* TABLE */
+
+.table {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.table thead th {
+  background: #f7f9fc;
+  color: #778399;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 15px 12px;
+  border-bottom: 1px solid #e9edf4;
+}
+
+.table tbody td {
+  padding: 16px 12px;
+  color: #4b5870;
+  border-color: #edf0f5;
+}
+
+.table tbody tr:hover {
+  background: #fafbfd;
+}
+
+.empty-icon {
+  font-size: 35px;
+  color: #aab5c5;
+}
+
+/* ALERTS */
+
+.alert {
+  font-size: 13px;
+  border-radius: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+  .sidebar {
+    min-height: auto;
+    padding-bottom: 20px !important;
+  }
+
+  .sidebar-footer {
+    display: none;
+  }
+
+  .sidebar-label {
+    margin-top: 15px;
+  }
+
+  .sidebar-link {
+    display: inline-block;
+    margin-right: 5px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .main-content {
+    padding: 20px !important;
+  }
+
+  .content-card {
+    padding: 18px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .stat-card h3 {
+    font-size: 23px;
+  }
+}
